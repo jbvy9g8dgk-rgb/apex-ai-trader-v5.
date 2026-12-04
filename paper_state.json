@@ -1,5 +1,5 @@
 {
-  "cash": 0.17635016050225616,
+  "cash": 0.851467619329755,
   "positions": {
     "usdgo": {
       "symbol": "USDGO",
@@ -25,14 +25,6 @@
       "opened": "2026-11-20T11:16:43+00:00",
       "peak_price": 1.52
     },
-    "bitway": {
-      "symbol": "BTW",
-      "quantity": 2.8375109662701834,
-      "entry": 3.46519,
-      "cost": 9.842347139834986,
-      "opened": "2026-12-02T10:58:05+00:00",
-      "peak_price": 3.81
-    },
     "near": {
       "symbol": "NEAR",
       "quantity": 0.9760541365068197,
@@ -41,13 +33,21 @@
       "opened": "2026-12-03T13:14:23+00:00",
       "peak_price": 4.99
     },
-    "beldex": {
-      "symbol": "BDX",
-      "quantity": 77.47533567046506,
-      "entry": 0.111422884,
-      "cost": 8.64115786461056,
-      "opened": "2026-12-04T08:18:51+00:00",
-      "peak_price": 0.111422884
+    "bitway": {
+      "symbol": "BTW",
+      "quantity": 2.3228251154077384,
+      "entry": 4.1161650000000005,
+      "cost": 9.570692572603456,
+      "opened": "2026-12-04T17:15:20+00:00",
+      "peak_price": 4.1161650000000005
+    },
+    "zcash": {
+      "symbol": "ZEC",
+      "quantity": 0.0069184981372815025,
+      "entry": 1381.4490700000001,
+      "cost": 9.567110370361808,
+      "opened": "2026-12-04T17:15:20+00:00",
+      "peak_price": 1381.4490700000001
     }
   },
   "trades": [
@@ -3326,6 +3326,42 @@
       "quantity": 77.47533567046506,
       "pnl_aud": null,
       "reason": "Score 89.2; EMA 12/26: bullish, MACD: bullish, RSI: 80.7, 24h: +14.11%, 7d: +9.18%, Confirmations: 4/5"
+    },
+    {
+      "at": "2026-12-04T17:15:20+00:00",
+      "side": "SELL",
+      "symbol": "BTW",
+      "price": 4.103835,
+      "quantity": 2.8375109662701834,
+      "pnl_aud": 1.79,
+      "reason": "take profit"
+    },
+    {
+      "at": "2026-12-04T17:15:20+00:00",
+      "side": "SELL",
+      "symbol": "BDX",
+      "price": 0.1056862325,
+      "quantity": 77.47533567046506,
+      "pnl_aud": -0.46,
+      "reason": "stop loss"
+    },
+    {
+      "at": "2026-12-04T17:15:20+00:00",
+      "side": "BUY",
+      "symbol": "BTW",
+      "price": 4.1161650000000005,
+      "quantity": 2.3228251154077384,
+      "pnl_aud": null,
+      "reason": "Score 86; EMA 12/26: bullish, MACD: bullish, RSI: 92.0, 24h: +19.62%, 7d: +148.07%, Confirmations: 4/5"
+    },
+    {
+      "at": "2026-12-04T17:15:20+00:00",
+      "side": "BUY",
+      "symbol": "ZEC",
+      "price": 1381.4490700000001,
+      "quantity": 0.0069184981372815025,
+      "pnl_aud": null,
+      "reason": "Score 84.9; EMA 12/26: bullish, MACD: bullish, RSI: 84.6, 24h: +4.33%, 7d: +21.19%, Confirmations: 4/5"
     }
   ],
   "equity_history": [
@@ -7472,9 +7508,13 @@
     {
       "at": "2026-12-04T08:18:51+00:00",
       "equity": 63.18
+    },
+    {
+      "at": "2026-12-04T17:15:20+00:00",
+      "equity": 63.76
     }
   ],
-  "last_scan": "2026-12-04T08:18:51+00:00",
+  "last_scan": "2026-12-04T17:15:20+00:00",
   "risk": {
     "date": "2026-12-04",
     "start_equity": 63.224007999482346,
