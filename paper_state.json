@@ -1,5 +1,5 @@
 {
-  "cash": 0.12159679058028594,
+  "cash": 0.16591309838790202,
   "positions": {
     "usdgo": {
       "symbol": "USDGO",
@@ -25,14 +25,6 @@
       "opened": "2026-11-20T11:16:43+00:00",
       "peak_price": 1.52
     },
-    "bianrensheng": {
-      "symbol": "\u5e01\u5b89\u4eba\u751f",
-      "quantity": 12.497227679752477,
-      "entry": 0.7075337110000001,
-      "cost": 8.851052087344657,
-      "opened": "2026-12-05T07:45:51+00:00",
-      "peak_price": 0.729987
-    },
     "starknet": {
       "symbol": "STRK",
       "quantity": 101.4988865123615,
@@ -47,7 +39,15 @@
       "entry": 0.18616783350000002,
       "cost": 5.958242738434002,
       "opened": "2026-12-06T03:42:32+00:00",
-      "peak_price": 0.18616783350000002
+      "peak_price": 0.198428
+    },
+    "bitway": {
+      "symbol": "BTW",
+      "quantity": 1.9683145671799047,
+      "entry": 4.126180000000001,
+      "cost": 8.129741821007185,
+      "opened": "2026-12-06T20:56:39+00:00",
+      "peak_price": 4.126180000000001
     }
   },
   "trades": [
@@ -3452,6 +3452,24 @@
       "quantity": 31.972711590834603,
       "pnl_aud": null,
       "reason": "Score 86; EMA 12/26: bullish, MACD: bullish, RSI: 88.4, 24h: +18.01%, 7d: +59.00%, Confirmations: 4/5"
+    },
+    {
+      "at": "2026-12-06T20:56:39+00:00",
+      "side": "SELL",
+      "symbol": "\u5e01\u5b89\u4eba\u751f",
+      "price": 0.654724438,
+      "quantity": 12.497227679752477,
+      "pnl_aud": -0.68,
+      "reason": "stop loss"
+    },
+    {
+      "at": "2026-12-06T20:56:39+00:00",
+      "side": "BUY",
+      "symbol": "BTW",
+      "price": 4.126180000000001,
+      "quantity": 1.9683145671799047,
+      "pnl_aud": null,
+      "reason": "Score 91.3; EMA 12/26: bullish, MACD: bullish, RSI: 79.4, 24h: +12.11%, 7d: +89.39%, Confirmations: 4/5"
     }
   ],
   "equity_history": [
@@ -7626,9 +7644,13 @@
     {
       "at": "2026-12-06T12:39:54+00:00",
       "equity": 63.94
+    },
+    {
+      "at": "2026-12-06T20:56:39+00:00",
+      "equity": 63.51
     }
   ],
-  "last_scan": "2026-12-06T12:39:54+00:00",
+  "last_scan": "2026-12-06T20:56:39+00:00",
   "risk": {
     "date": "2026-12-06",
     "start_equity": 63.50724492878619,
