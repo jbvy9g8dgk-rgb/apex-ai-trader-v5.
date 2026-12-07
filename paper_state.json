@@ -1,5 +1,5 @@
 {
-  "cash": 0.13066260495303705,
+  "cash": 0.11587297564883592,
   "positions": {
     "usdgo": {
       "symbol": "USDGO",
@@ -25,21 +25,13 @@
       "opened": "2026-11-20T11:16:43+00:00",
       "peak_price": 1.52
     },
-    "algorand": {
-      "symbol": "ALGO",
-      "quantity": 31.972711590834603,
-      "entry": 0.18616783350000002,
-      "cost": 5.958242738434002,
-      "opened": "2026-12-06T03:42:32+00:00",
-      "peak_price": 0.198428
-    },
     "pepe": {
       "symbol": "PEPE",
       "quantity": 1678154.4505210298,
       "entry": 5.42813e-06,
       "cost": 9.118349758024223,
       "opened": "2026-12-07T02:20:53+00:00",
-      "peak_price": 5.42813e-06
+      "peak_price": 5.51e-06
     },
     "zcash": {
       "symbol": "ZEC",
@@ -48,6 +40,14 @@
       "cost": 6.4024676426988085,
       "opened": "2026-12-07T02:20:53+00:00",
       "peak_price": 1234.5290200000002
+    },
+    "pieverse": {
+      "symbol": "PIEVERSE",
+      "quantity": 0.8243971310995444,
+      "entry": 6.880305000000001,
+      "cost": 5.6777758067929405,
+      "opened": "2026-12-07T11:55:25+00:00",
+      "peak_price": 6.880305000000001
     }
   },
   "trades": [
@@ -3506,6 +3506,24 @@
       "quantity": 0.005180981141397293,
       "pnl_aud": null,
       "reason": "Score 73.7; EMA 12/26: bullish, MACD: bullish, RSI: 87.8, 24h: +0.66%, 7d: +5.35%, Confirmations: 4/5"
+    },
+    {
+      "at": "2026-12-07T11:55:25+00:00",
+      "side": "SELL",
+      "symbol": "ALGO",
+      "price": 0.1772966555,
+      "quantity": 31.972711590834603,
+      "pnl_aud": -0.3,
+      "reason": "stop loss"
+    },
+    {
+      "at": "2026-12-07T11:55:25+00:00",
+      "side": "BUY",
+      "symbol": "PIEVERSE",
+      "price": 6.880305000000001,
+      "quantity": 0.8243971310995444,
+      "pnl_aud": null,
+      "reason": "Score 82.5; EMA 12/26: bullish, MACD: bullish, RSI: 96.7, 24h: +45.47%, 7d: +5.41%, Confirmations: 4/5"
     }
   ],
   "equity_history": [
@@ -7688,9 +7706,13 @@
     {
       "at": "2026-12-07T02:20:53+00:00",
       "equity": 60.75
+    },
+    {
+      "at": "2026-12-07T11:55:25+00:00",
+      "equity": 60.19
     }
   ],
-  "last_scan": "2026-12-07T02:20:53+00:00",
+  "last_scan": "2026-12-07T11:55:25+00:00",
   "risk": {
     "date": "2026-12-07",
     "start_equity": 60.82778598656397,
