@@ -1,5 +1,5 @@
 {
-  "cash": 0.04320380067826557,
+  "cash": 0.03854438113946945,
   "positions": {
     "usdgo": {
       "symbol": "USDGO",
@@ -39,15 +39,15 @@
       "entry": 6.24936,
       "cost": 8.914184310670002,
       "opened": "2026-12-08T01:26:23+00:00",
-      "peak_price": 6.24936
+      "peak_price": 6.32
     },
-    "starknet": {
-      "symbol": "STRK",
-      "quantity": 25.517229036733188,
-      "entry": 0.082880134,
-      "cost": 2.1169862332350102,
-      "opened": "2026-12-08T01:26:23+00:00",
-      "peak_price": 0.082880134
+    "ethena": {
+      "symbol": "ENA",
+      "quantity": 11.249683193377304,
+      "entry": 0.167719202,
+      "cost": 1.8886746758339992,
+      "opened": "2026-12-08T23:36:52+00:00",
+      "peak_price": 0.167719202
     }
   },
   "trades": [
@@ -3560,6 +3560,24 @@
       "quantity": 25.517229036733188,
       "pnl_aud": null,
       "reason": "Score 91.0; EMA 12/26: bullish, MACD: bullish, RSI: 72.2, 24h: +2.19%, 7d: +75.95%, Confirmations: 4/5"
+    },
+    {
+      "at": "2026-12-08T23:36:52+00:00",
+      "side": "SELL",
+      "symbol": "STRK",
+      "price": 0.073906973,
+      "quantity": 25.517229036733188,
+      "pnl_aud": -0.23,
+      "reason": "stop loss"
+    },
+    {
+      "at": "2026-12-08T23:36:52+00:00",
+      "side": "BUY",
+      "symbol": "ENA",
+      "price": 0.167719202,
+      "quantity": 11.249683193377304,
+      "pnl_aud": null,
+      "reason": "Score 81.8; EMA 12/26: bullish, MACD: bullish, RSI: 95.4, 24h: +24.23%, 7d: +4.31%, Confirmations: 4/5"
     }
   ],
   "equity_history": [
@@ -7754,9 +7772,13 @@
     {
       "at": "2026-12-08T12:13:58+00:00",
       "equity": 59.6
+    },
+    {
+      "at": "2026-12-08T23:36:52+00:00",
+      "equity": 59.57
     }
   ],
-  "last_scan": "2026-12-08T12:13:58+00:00",
+  "last_scan": "2026-12-08T23:36:52+00:00",
   "risk": {
     "date": "2026-12-08",
     "start_equity": 59.4553437999531,
