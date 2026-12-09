@@ -1,5 +1,5 @@
 {
-  "cash": 0.03854438113946945,
+  "cash": 0.036085411285470714,
   "positions": {
     "usdgo": {
       "symbol": "USDGO",
@@ -31,7 +31,7 @@
       "entry": 5.42813e-06,
       "cost": 9.118349758024223,
       "opened": "2026-12-07T02:20:53+00:00",
-      "peak_price": 5.65e-06
+      "peak_price": 5.66e-06
     },
     "pieverse": {
       "symbol": "PIEVERSE",
@@ -43,11 +43,11 @@
     },
     "ethena": {
       "symbol": "ENA",
-      "quantity": 11.249683193377304,
-      "entry": 0.167719202,
-      "cost": 1.8886746758339992,
-      "opened": "2026-12-08T23:36:52+00:00",
-      "peak_price": 0.167719202
+      "quantity": 11.20916342852503,
+      "entry": 0.1575870265,
+      "cost": 1.7681851529880586,
+      "opened": "2026-12-09T07:57:55+00:00",
+      "peak_price": 0.1575870265
     }
   },
   "trades": [
@@ -3578,6 +3578,24 @@
       "quantity": 11.249683193377304,
       "pnl_aud": null,
       "reason": "Score 81.8; EMA 12/26: bullish, MACD: bullish, RSI: 95.4, 24h: +24.23%, 7d: +4.31%, Confirmations: 4/5"
+    },
+    {
+      "at": "2026-12-09T07:57:55+00:00",
+      "side": "SELL",
+      "symbol": "ENA",
+      "price": 0.1571149735,
+      "quantity": 11.249683193377304,
+      "pnl_aud": -0.12,
+      "reason": "stop loss"
+    },
+    {
+      "at": "2026-12-09T07:57:55+00:00",
+      "side": "BUY",
+      "symbol": "ENA",
+      "price": 0.1575870265,
+      "quantity": 11.20916342852503,
+      "pnl_aud": null,
+      "reason": "Score 79.6; EMA 12/26: bullish, MACD: bullish, RSI: 91.1, 24h: +15.15%, 7d: +0.96%, Confirmations: 4/5"
     }
   ],
   "equity_history": [
@@ -7776,12 +7794,16 @@
     {
       "at": "2026-12-08T23:36:52+00:00",
       "equity": 59.57
+    },
+    {
+      "at": "2026-12-09T07:57:55+00:00",
+      "equity": 59.21
     }
   ],
-  "last_scan": "2026-12-08T23:36:52+00:00",
+  "last_scan": "2026-12-09T07:57:55+00:00",
   "risk": {
-    "date": "2026-12-08",
-    "start_equity": 59.4553437999531,
+    "date": "2026-12-09",
+    "start_equity": 59.21696966878859,
     "locked": false
   }
 }
