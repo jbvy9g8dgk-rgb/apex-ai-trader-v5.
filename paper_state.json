@@ -1,5 +1,5 @@
 {
-  "cash": 0.036085411285470714,
+  "cash": 0.034545156406441846,
   "positions": {
     "usdgo": {
       "symbol": "USDGO",
@@ -41,13 +41,13 @@
       "opened": "2026-12-08T01:26:23+00:00",
       "peak_price": 6.5
     },
-    "ethena": {
-      "symbol": "ENA",
-      "quantity": 11.20916342852503,
-      "entry": 0.1575870265,
-      "cost": 1.7681851529880586,
-      "opened": "2026-12-09T07:57:55+00:00",
-      "peak_price": 0.1575870265
+    "venice-token": {
+      "symbol": "VVV",
+      "quantity": 0.04331680115212958,
+      "entry": 39.03847,
+      "cost": 1.6927126639156491,
+      "opened": "2026-12-10T11:26:25+00:00",
+      "peak_price": 39.03847
     }
   },
   "trades": [
@@ -3596,6 +3596,24 @@
       "quantity": 11.20916342852503,
       "pnl_aud": null,
       "reason": "Score 79.6; EMA 12/26: bullish, MACD: bullish, RSI: 91.1, 24h: +15.15%, 7d: +0.96%, Confirmations: 4/5"
+    },
+    {
+      "at": "2026-12-10T11:26:25+00:00",
+      "side": "SELL",
+      "symbol": "ENA",
+      "price": 0.151025122,
+      "quantity": 11.20916342852503,
+      "pnl_aud": -0.08,
+      "reason": "stop loss"
+    },
+    {
+      "at": "2026-12-10T11:26:25+00:00",
+      "side": "BUY",
+      "symbol": "VVV",
+      "price": 39.03847,
+      "quantity": 0.04331680115212958,
+      "pnl_aud": null,
+      "reason": "Score 86; EMA 12/26: bullish, MACD: bullish, RSI: 95.5, 24h: +11.28%, 7d: +21.04%, Confirmations: 4/5"
     }
   ],
   "equity_history": [
@@ -7802,12 +7820,16 @@
     {
       "at": "2026-12-09T23:19:02+00:00",
       "equity": 59.33
+    },
+    {
+      "at": "2026-12-10T11:26:25+00:00",
+      "equity": 59.28
     }
   ],
-  "last_scan": "2026-12-09T23:19:02+00:00",
+  "last_scan": "2026-12-10T11:26:25+00:00",
   "risk": {
-    "date": "2026-12-09",
-    "start_equity": 59.21696966878859,
+    "date": "2026-12-10",
+    "start_equity": 59.28704437603345,
     "locked": false
   }
 }
