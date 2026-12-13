@@ -1,5 +1,5 @@
 {
-  "cash": 0.02586821736375655,
+  "cash": 1.6405655751941435,
   "positions": {
     "usdgo": {
       "symbol": "USDGO",
@@ -33,21 +33,21 @@
       "opened": "2026-12-07T02:20:53+00:00",
       "peak_price": 5.71e-06
     },
-    "pieverse": {
-      "symbol": "PIEVERSE",
-      "quantity": 1.4249905640959017,
-      "entry": 6.24936,
-      "cost": 8.914184310670002,
-      "opened": "2026-12-08T01:26:23+00:00",
-      "peak_price": 7.05
-    },
     "bitway": {
       "symbol": "BTW",
       "quantity": 0.19786851404421038,
       "entry": 6.399585,
       "cost": 1.2675426508240677,
       "opened": "2026-12-12T11:25:22+00:00",
-      "peak_price": 6.67
+      "peak_price": 6.76
+    },
+    "pieverse": {
+      "symbol": "PIEVERSE",
+      "quantity": 1.2048320312540053,
+      "entry": 7.57134,
+      "cost": 9.131315144466214,
+      "opened": "2026-12-13T17:42:29+00:00",
+      "peak_price": 7.57134
     }
   },
   "trades": [
@@ -3668,6 +3668,24 @@
       "quantity": 0.19786851404421038,
       "pnl_aud": null,
       "reason": "Score 91.8; EMA 12/26: bullish, MACD: bullish, RSI: 69.3, 24h: +1.32%, 7d: +36.93%, Confirmations: 4/5"
+    },
+    {
+      "at": "2026-12-13T17:42:29+00:00",
+      "side": "SELL",
+      "symbol": "PIEVERSE",
+      "price": 7.54866,
+      "quantity": 1.4249905640959017,
+      "pnl_aud": 1.83,
+      "reason": "take profit"
+    },
+    {
+      "at": "2026-12-13T17:42:29+00:00",
+      "side": "BUY",
+      "symbol": "PIEVERSE",
+      "price": 7.57134,
+      "quantity": 1.2048320312540053,
+      "pnl_aud": null,
+      "reason": "Score 86; EMA 12/26: bullish, MACD: bullish, RSI: 90.7, 24h: +14.38%, 7d: +43.72%, Confirmations: 4/5"
     }
   ],
   "equity_history": [
@@ -7894,9 +7912,13 @@
     {
       "at": "2026-12-13T03:08:33+00:00",
       "equity": 60.05
+    },
+    {
+      "at": "2026-12-13T17:42:29+00:00",
+      "equity": 60.85
     }
   ],
-  "last_scan": "2026-12-13T03:08:33+00:00",
+  "last_scan": "2026-12-13T17:42:29+00:00",
   "risk": {
     "date": "2026-12-13",
     "start_equity": 60.045389570948984,
