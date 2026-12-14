@@ -1,5 +1,5 @@
 {
-  "cash": 1.6405655751941435,
+  "cash": 0.05740412929329208,
   "positions": {
     "usdgo": {
       "symbol": "USDGO",
@@ -33,21 +33,21 @@
       "opened": "2026-12-07T02:20:53+00:00",
       "peak_price": 5.71e-06
     },
-    "bitway": {
-      "symbol": "BTW",
-      "quantity": 0.19786851404421038,
-      "entry": 6.399585,
-      "cost": 1.2675426508240677,
-      "opened": "2026-12-12T11:25:22+00:00",
-      "peak_price": 6.76
-    },
     "pieverse": {
       "symbol": "PIEVERSE",
       "quantity": 1.2048320312540053,
       "entry": 7.57134,
       "cost": 9.131315144466214,
       "opened": "2026-12-13T17:42:29+00:00",
-      "peak_price": 7.57134
+      "peak_price": 7.63
+    },
+    "pi-network": {
+      "symbol": "PI",
+      "quantity": 28.76812159751247,
+      "entry": 0.09767729650000001,
+      "cost": 2.8128023353713076,
+      "opened": "2026-12-14T07:13:09+00:00",
+      "peak_price": 0.09767729650000001
     }
   },
   "trades": [
@@ -3686,6 +3686,24 @@
       "quantity": 1.2048320312540053,
       "pnl_aud": null,
       "reason": "Score 86; EMA 12/26: bullish, MACD: bullish, RSI: 90.7, 24h: +14.38%, 7d: +43.72%, Confirmations: 4/5"
+    },
+    {
+      "at": "2026-12-14T07:13:09+00:00",
+      "side": "SELL",
+      "symbol": "BTW",
+      "price": 6.220655000000001,
+      "quantity": 0.19786851404421038,
+      "pnl_aud": -0.04,
+      "reason": "trailing stop"
+    },
+    {
+      "at": "2026-12-14T07:13:09+00:00",
+      "side": "BUY",
+      "symbol": "PI",
+      "price": 0.09767729650000001,
+      "quantity": 28.76812159751247,
+      "pnl_aud": null,
+      "reason": "Score 86; EMA 12/26: bullish, MACD: bullish, RSI: 86.8, 24h: +12.79%, 7d: +29.09%, Confirmations: 4/5"
     }
   ],
   "equity_history": [
@@ -7916,12 +7934,16 @@
     {
       "at": "2026-12-13T17:42:29+00:00",
       "equity": 60.85
+    },
+    {
+      "at": "2026-12-14T07:13:09+00:00",
+      "equity": 60.86
     }
   ],
-  "last_scan": "2026-12-13T17:42:29+00:00",
+  "last_scan": "2026-12-14T07:13:09+00:00",
   "risk": {
-    "date": "2026-12-13",
-    "start_equity": 60.045389570948984,
+    "date": "2026-12-14",
+    "start_equity": 60.86568032701027,
     "locked": false
   }
 }
