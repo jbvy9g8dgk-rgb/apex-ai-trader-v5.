@@ -1,5 +1,5 @@
 {
-  "cash": 0.17932096862203473,
+  "cash": 5.7575234333034295,
   "positions": {
     "usdgo": {
       "symbol": "USDGO",
@@ -8,14 +8,6 @@
       "cost": 14.515633755868963,
       "opened": "2026-10-13T00:33:43+00:00",
       "peak_price": 1.56
-    },
-    "ondo-us-dollar-yield": {
-      "symbol": "USDY",
-      "quantity": 8.225397088378076,
-      "entry": 1.652475,
-      "cost": 13.605855316671175,
-      "opened": "2026-10-18T16:54:45+00:00",
-      "peak_price": 1.81
     },
     "gho": {
       "symbol": "GHO",
@@ -48,6 +40,14 @@
       "cost": 8.786727462479709,
       "opened": "2026-12-25T00:47:55+00:00",
       "peak_price": 1251.76
+    },
+    "canton-network": {
+      "symbol": "CC",
+      "quantity": 64.55334127792408,
+      "entry": 0.13968922,
+      "cost": 9.026423297398525,
+      "opened": "2026-12-26T06:41:49+00:00",
+      "peak_price": 0.13968922
     }
   },
   "trades": [
@@ -3938,6 +3938,24 @@
       "quantity": 0.007059791954557345,
       "pnl_aud": null,
       "reason": "Score 86; EMA 12/26: bullish, MACD: bullish, RSI: 91.7, 24h: +14.27%, 7d: +20.97%, Confirmations: 4/5"
+    },
+    {
+      "at": "2026-12-26T06:41:49+00:00",
+      "side": "SELL",
+      "symbol": "USDY",
+      "price": 1.77733,
+      "quantity": 8.225397088378076,
+      "pnl_aud": 1.0,
+      "reason": "momentum reversal"
+    },
+    {
+      "at": "2026-12-26T06:41:49+00:00",
+      "side": "BUY",
+      "symbol": "CC",
+      "price": 0.13968922,
+      "quantity": 64.55334127792408,
+      "pnl_aud": null,
+      "reason": "Score 86; EMA 12/26: bullish, MACD: bullish, RSI: 96.8, 24h: +8.34%, 7d: +14.32%, Confirmations: 4/5"
     }
   ],
   "equity_history": [
@@ -8348,12 +8366,16 @@
     {
       "at": "2026-12-25T20:33:15+00:00",
       "equity": 60.08
+    },
+    {
+      "at": "2026-12-26T06:41:49+00:00",
+      "equity": 60.15
     }
   ],
-  "last_scan": "2026-12-25T20:33:15+00:00",
+  "last_scan": "2026-12-26T06:41:49+00:00",
   "risk": {
-    "date": "2026-12-25",
-    "start_equity": 60.36676283937064,
+    "date": "2026-12-26",
+    "start_equity": 60.21273637122323,
     "locked": false
   }
 }
