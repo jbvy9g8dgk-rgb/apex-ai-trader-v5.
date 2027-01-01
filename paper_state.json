@@ -1,5 +1,5 @@
 {
-  "cash": 0.945673597463534,
+  "cash": 0.253135430846287,
   "positions": {
     "usdgo": {
       "symbol": "USDGO",
@@ -17,22 +17,6 @@
       "opened": "2026-12-28T14:02:29+00:00",
       "peak_price": 141.68
     },
-    "zcash": {
-      "symbol": "ZEC",
-      "quantity": 0.006566318481927587,
-      "entry": 1447.3678000000002,
-      "cost": 9.513381813222159,
-      "opened": "2026-12-30T09:45:09+00:00",
-      "peak_price": 1633.7
-    },
-    "uniswap": {
-      "symbol": "UNI",
-      "quantity": 1.1754914118119622,
-      "entry": 7.59137,
-      "cost": 8.932513829125861,
-      "opened": "2026-12-30T22:52:41+00:00",
-      "peak_price": 7.72
-    },
     "starknet": {
       "symbol": "STRK",
       "quantity": 81.42222133478109,
@@ -41,13 +25,29 @@
       "opened": "2026-12-31T18:56:26+00:00",
       "peak_price": 0.12293
     },
-    "canton-network": {
-      "symbol": "CC",
-      "quantity": 58.92791917863182,
-      "entry": 0.1634858615,
-      "cost": 9.643515514954315,
-      "opened": "2027-01-01T00:06:37+00:00",
-      "peak_price": 0.1634858615
+    "magma-finance": {
+      "symbol": "MAGMA",
+      "quantity": 1.8461654222091177,
+      "entry": 5.117665000000001,
+      "cost": 9.457504221615274,
+      "opened": "2027-01-01T21:49:50+00:00",
+      "peak_price": 5.117665000000001
+    },
+    "venice-token": {
+      "symbol": "VVV",
+      "quantity": 0.16498205568888868,
+      "entry": 57.24574,
+      "cost": 9.453964384496272,
+      "opened": "2027-01-01T21:49:50+00:00",
+      "peak_price": 57.24574
+    },
+    "quant-network": {
+      "symbol": "QNT",
+      "quantity": 0.04876542662293846,
+      "entry": 193.59996500000003,
+      "cost": 9.450425872298364,
+      "opened": "2027-01-01T21:49:50+00:00",
+      "peak_price": 193.59996500000003
     }
   },
   "trades": [
@@ -4136,6 +4136,60 @@
       "quantity": 58.92791917863182,
       "pnl_aud": null,
       "reason": "Score 88.4; EMA 12/26: bullish, MACD: bullish, RSI: 83.0, 24h: +8.26%, 7d: +31.88%, Confirmations: 4/5"
+    },
+    {
+      "at": "2027-01-01T21:49:50+00:00",
+      "side": "SELL",
+      "symbol": "ZEC",
+      "price": 1547.33551,
+      "quantity": 0.006566318481927587,
+      "pnl_aud": 0.64,
+      "reason": "trailing stop"
+    },
+    {
+      "at": "2027-01-01T21:49:50+00:00",
+      "side": "SELL",
+      "symbol": "UNI",
+      "price": 7.179215000000001,
+      "quantity": 1.1754914118119622,
+      "pnl_aud": -0.5,
+      "reason": "stop loss"
+    },
+    {
+      "at": "2027-01-01T21:49:50+00:00",
+      "side": "SELL",
+      "symbol": "CC",
+      "price": 0.154386073,
+      "quantity": 58.92791917863182,
+      "pnl_aud": -0.55,
+      "reason": "stop loss"
+    },
+    {
+      "at": "2027-01-01T21:49:50+00:00",
+      "side": "BUY",
+      "symbol": "MAGMA",
+      "price": 5.117665000000001,
+      "quantity": 1.8461654222091177,
+      "pnl_aud": null,
+      "reason": "Score 88.7; EMA 12/26: bullish, MACD: bullish, RSI: 82.6, 24h: +26.33%, 7d: +1442.09%, Confirmations: 4/5"
+    },
+    {
+      "at": "2027-01-01T21:49:50+00:00",
+      "side": "BUY",
+      "symbol": "VVV",
+      "price": 57.24574,
+      "quantity": 0.16498205568888868,
+      "pnl_aud": null,
+      "reason": "Score 86; EMA 12/26: bullish, MACD: bullish, RSI: 93.5, 24h: +7.39%, 7d: +17.50%, Confirmations: 4/5"
+    },
+    {
+      "at": "2027-01-01T21:49:50+00:00",
+      "side": "BUY",
+      "symbol": "QNT",
+      "price": 193.59996500000003,
+      "quantity": 0.04876542662293846,
+      "pnl_aud": null,
+      "reason": "Score 84.4; EMA 12/26: bullish, MACD: bullish, RSI: 98.5, 24h: +9.09%, 7d: +8.33%, Confirmations: 4/5"
     }
   ],
   "equity_history": [
@@ -8646,9 +8700,13 @@
     {
       "at": "2027-01-01T15:37:31+00:00",
       "equity": 64.43
+    },
+    {
+      "at": "2027-01-01T21:49:50+00:00",
+      "equity": 62.98
     }
   ],
-  "last_scan": "2027-01-01T15:37:31+00:00",
+  "last_scan": "2027-01-01T21:49:50+00:00",
   "risk": {
     "date": "2027-01-01",
     "start_equity": 64.31613833540588,
