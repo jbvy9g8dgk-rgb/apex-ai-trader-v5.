@@ -1,5 +1,5 @@
 {
-  "cash": 0.17717435646845026,
+  "cash": 0.18109701696635483,
   "positions": {
     "usdgo": {
       "symbol": "USDGO",
@@ -17,30 +17,6 @@
       "opened": "2026-12-28T14:02:29+00:00",
       "peak_price": 141.68
     },
-    "magma-finance": {
-      "symbol": "MAGMA",
-      "quantity": 1.8461654222091177,
-      "entry": 5.117665000000001,
-      "cost": 9.457504221615274,
-      "opened": "2027-01-01T21:49:50+00:00",
-      "peak_price": 5.57
-    },
-    "venice-token": {
-      "symbol": "VVV",
-      "quantity": 0.16498205568888868,
-      "entry": 57.24574,
-      "cost": 9.453964384496272,
-      "opened": "2027-01-01T21:49:50+00:00",
-      "peak_price": 57.24574
-    },
-    "near": {
-      "symbol": "NEAR",
-      "quantity": 2.349490935715302,
-      "entry": 3.9759550000000004,
-      "cost": 9.350811703545245,
-      "opened": "2027-01-02T02:26:12+00:00",
-      "peak_price": 3.9759550000000004
-    },
     "pi-network": {
       "symbol": "PI",
       "quantity": 94.44738548582075,
@@ -48,6 +24,30 @@
       "cost": 8.681543466954054,
       "opened": "2027-01-02T02:26:12+00:00",
       "peak_price": 0.091827535
+    },
+    "magma-finance": {
+      "symbol": "MAGMA",
+      "quantity": 1.7929199934290951,
+      "entry": 5.047560000000001,
+      "cost": 9.058921113274996,
+      "opened": "2027-01-02T09:29:10+00:00",
+      "peak_price": 5.047560000000001
+    },
+    "pieverse": {
+      "symbol": "PIEVERSE",
+      "quantity": 1.3769717340664014,
+      "entry": 6.56984,
+      "cost": 9.055530461316144,
+      "opened": "2027-01-02T09:29:10+00:00",
+      "peak_price": 6.56984
+    },
+    "figure-heloc": {
+      "symbol": "FIGR_HELOC",
+      "quantity": 5.36461304552806,
+      "entry": 1.652475,
+      "cost": 8.873753831351388,
+      "opened": "2027-01-02T09:29:10+00:00",
+      "peak_price": 1.652475
     }
   },
   "trades": [
@@ -4226,6 +4226,60 @@
       "quantity": 94.44738548582075,
       "pnl_aud": null,
       "reason": "Score 76.4; EMA 12/26: bullish, MACD: bullish, RSI: 90.4, 24h: +2.78%, 7d: +3.75%, Confirmations: 4/5"
+    },
+    {
+      "at": "2027-01-02T09:29:10+00:00",
+      "side": "SELL",
+      "symbol": "MAGMA",
+      "price": 5.03244,
+      "quantity": 1.8461654222091177,
+      "pnl_aud": -0.18,
+      "reason": "trailing stop"
+    },
+    {
+      "at": "2027-01-02T09:29:10+00:00",
+      "side": "SELL",
+      "symbol": "VVV",
+      "price": 53.849105,
+      "quantity": 0.16498205568888868,
+      "pnl_aud": -0.58,
+      "reason": "stop loss"
+    },
+    {
+      "at": "2027-01-02T09:29:10+00:00",
+      "side": "SELL",
+      "symbol": "NEAR",
+      "price": 3.764345,
+      "quantity": 2.349490935715302,
+      "pnl_aud": -0.52,
+      "reason": "stop loss"
+    },
+    {
+      "at": "2027-01-02T09:29:10+00:00",
+      "side": "BUY",
+      "symbol": "MAGMA",
+      "price": 5.047560000000001,
+      "quantity": 1.7929199934290951,
+      "pnl_aud": null,
+      "reason": "Score 94.3; EMA 12/26: bullish, MACD: bullish, RSI: 75.6, 24h: +13.83%, 7d: +1455.49%, Confirmations: 4/5"
+    },
+    {
+      "at": "2027-01-02T09:29:10+00:00",
+      "side": "BUY",
+      "symbol": "PIEVERSE",
+      "price": 6.56984,
+      "quantity": 1.3769717340664014,
+      "pnl_aud": null,
+      "reason": "Score 78.8; EMA 12/26: bullish, MACD: bullish, RSI: 88.4, 24h: +3.88%, 7d: +4.31%, Confirmations: 4/5"
+    },
+    {
+      "at": "2027-01-02T09:29:10+00:00",
+      "side": "BUY",
+      "symbol": "FIGR_HELOC",
+      "price": 1.652475,
+      "quantity": 5.36461304552806,
+      "pnl_aud": null,
+      "reason": "Score 74.3; EMA 12/26: bullish, MACD: bullish, RSI: 99.9, 24h: +2.76%, 7d: +0.48%, Confirmations: 4/5"
     }
   ],
   "equity_history": [
@@ -8744,9 +8798,13 @@
     {
       "at": "2027-01-02T02:26:12+00:00",
       "equity": 62.29
+    },
+    {
+      "at": "2027-01-02T09:29:10+00:00",
+      "equity": 60.33
     }
   ],
-  "last_scan": "2027-01-02T02:26:12+00:00",
+  "last_scan": "2027-01-02T09:29:10+00:00",
   "risk": {
     "date": "2027-01-02",
     "start_equity": 62.38372111454676,
