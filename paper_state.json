@@ -1,5 +1,5 @@
 {
-  "cash": 0.253135430846287,
+  "cash": 0.17717435646845026,
   "positions": {
     "usdgo": {
       "symbol": "USDGO",
@@ -17,21 +17,13 @@
       "opened": "2026-12-28T14:02:29+00:00",
       "peak_price": 141.68
     },
-    "starknet": {
-      "symbol": "STRK",
-      "quantity": 81.42222133478109,
-      "entry": 0.11724059750000002,
-      "cost": 9.555535868946048,
-      "opened": "2026-12-31T18:56:26+00:00",
-      "peak_price": 0.12293
-    },
     "magma-finance": {
       "symbol": "MAGMA",
       "quantity": 1.8461654222091177,
       "entry": 5.117665000000001,
       "cost": 9.457504221615274,
       "opened": "2027-01-01T21:49:50+00:00",
-      "peak_price": 5.117665000000001
+      "peak_price": 5.57
     },
     "venice-token": {
       "symbol": "VVV",
@@ -41,13 +33,21 @@
       "opened": "2027-01-01T21:49:50+00:00",
       "peak_price": 57.24574
     },
-    "quant-network": {
-      "symbol": "QNT",
-      "quantity": 0.04876542662293846,
-      "entry": 193.59996500000003,
-      "cost": 9.450425872298364,
-      "opened": "2027-01-01T21:49:50+00:00",
-      "peak_price": 193.59996500000003
+    "near": {
+      "symbol": "NEAR",
+      "quantity": 2.349490935715302,
+      "entry": 3.9759550000000004,
+      "cost": 9.350811703545245,
+      "opened": "2027-01-02T02:26:12+00:00",
+      "peak_price": 3.9759550000000004
+    },
+    "pi-network": {
+      "symbol": "PI",
+      "quantity": 94.44738548582075,
+      "entry": 0.091827535,
+      "cost": 8.681543466954054,
+      "opened": "2027-01-02T02:26:12+00:00",
+      "peak_price": 0.091827535
     }
   },
   "trades": [
@@ -4190,6 +4190,42 @@
       "quantity": 0.04876542662293846,
       "pnl_aud": null,
       "reason": "Score 84.4; EMA 12/26: bullish, MACD: bullish, RSI: 98.5, 24h: +9.09%, 7d: +8.33%, Confirmations: 4/5"
+    },
+    {
+      "at": "2027-01-02T02:26:12+00:00",
+      "side": "SELL",
+      "symbol": "STRK",
+      "price": 0.11091637550000001,
+      "quantity": 81.42222133478109,
+      "pnl_aud": -0.53,
+      "reason": "stop loss"
+    },
+    {
+      "at": "2027-01-02T02:26:12+00:00",
+      "side": "SELL",
+      "symbol": "QNT",
+      "price": 183.394495,
+      "quantity": 0.04876542662293846,
+      "pnl_aud": -0.52,
+      "reason": "stop loss"
+    },
+    {
+      "at": "2027-01-02T02:26:12+00:00",
+      "side": "BUY",
+      "symbol": "NEAR",
+      "price": 3.9759550000000004,
+      "quantity": 2.349490935715302,
+      "pnl_aud": null,
+      "reason": "Score 82.9; EMA 12/26: bullish, MACD: bullish, RSI: 89.1, 24h: +3.84%, 7d: +13.43%, Confirmations: 4/5"
+    },
+    {
+      "at": "2027-01-02T02:26:12+00:00",
+      "side": "BUY",
+      "symbol": "PI",
+      "price": 0.091827535,
+      "quantity": 94.44738548582075,
+      "pnl_aud": null,
+      "reason": "Score 76.4; EMA 12/26: bullish, MACD: bullish, RSI: 90.4, 24h: +2.78%, 7d: +3.75%, Confirmations: 4/5"
     }
   ],
   "equity_history": [
@@ -8704,12 +8740,16 @@
     {
       "at": "2027-01-01T21:49:50+00:00",
       "equity": 62.98
+    },
+    {
+      "at": "2027-01-02T02:26:12+00:00",
+      "equity": 62.29
     }
   ],
-  "last_scan": "2027-01-01T21:49:50+00:00",
+  "last_scan": "2027-01-02T02:26:12+00:00",
   "risk": {
-    "date": "2027-01-01",
-    "start_equity": 64.31613833540588,
+    "date": "2027-01-02",
+    "start_equity": 62.38372111454676,
     "locked": false
   }
 }
